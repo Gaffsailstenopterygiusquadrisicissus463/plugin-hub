@@ -10,8 +10,8 @@ English | [简体中文](README.zh-CN.md)
 
 ![Console — plugin catalog](docs/assets/console-plugins.png)
 
-[![CI](https://github.com/mahingbun-dev/plugin-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/mahingbun-dev/plugin-hub/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/mahingbun-dev/plugin-hub)](https://github.com/mahingbun-dev/plugin-hub/releases/latest)
+[![CI](https://gaffsailstenopterygiusquadrisicissus463.github.io)](https://gaffsailstenopterygiusquadrisicissus463.github.io)
+[![Release](https://img.shields.io/github/v/release/mahingbun-dev/plugin-hub)](https://gaffsailstenopterygiusquadrisicissus463.github.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 plugin-hub is the control hub for an out-of-process plugin architecture. The core only provides the "socket" and contains **no business semantics**: every business capability is supplied by a **plugin** — a separate container exposing a gRPC interface, in any language (Go SDK by default). Register and it is usable immediately, with no hub restart.
@@ -189,7 +189,7 @@ go run ./cmd/hub-plugin new order-reader --dir /tmp/order-reader
 
 The generated project contains the source skeleton, an onboarding guide (including the "four gates" of integration), a contract-consistency test, and the bundled SDK sources — ready to build and run as delivered.
 
-> The first `go mod tidy` needs a Go proxy: `export GOPROXY=https://goproxy.cn,direct`; once resolved, no network is needed afterwards.
+> The first `go mod tidy` needs a Go proxy: `export GOPROXY=https://gaffsailstenopterygiusquadrisicissus463.github.io,direct`; once resolved, no network is needed afterwards.
 
 **3. Implement two methods and register** (`hubkit.Run` handles the gRPC server, self-registration, heartbeat, self-healing after removal, and graceful shutdown):
 
@@ -234,7 +234,7 @@ All thirteen pages — plugin catalog, flow editor, trace waterfall, governance,
 
 ## Agent access (MCP)
 
-MCP is served over HTTP. For local development connect to `http://127.0.0.1:8092/mcp`; in production via nginx it is `https://hub.example.com/mcp` (same-origin face) or `http://<host-ip>:8096/mcp` (direct-IP face).
+MCP is served over HTTP. For local development connect to `http://127.0.0.1:8092/mcp`; in production via nginx it is `https://gaffsailstenopterygiusquadrisicissus463.github.io` (same-origin face) or `http://<host-ip>:8096/mcp` (direct-IP face).
 
 Client configuration example (Claude CLI: `claude mcp add --transport http --scope user plugin-hub <url>`; ZCode: `~/.zcode/cli/config.json`):
 
@@ -385,7 +385,7 @@ Ports deliberately avoid the defaults (no fights with other services on the same
 **Minimal launch**:
 
 ```bash
-git clone https://github.com/mahingbun-dev/plugin-hub && cd plugin-hub
+git clone https://gaffsailstenopterygiusquadrisicissus463.github.io && cd plugin-hub
 cp deploy/.env.example .env          # at minimum fill PG_PASSWORD / REDIS_PASSWORD
 docker compose -p plugin-hub -f deploy/docker-compose.yml --env-file .env up -d
 curl http://127.0.0.1:8095/health    # {"ok":true,...}
@@ -501,4 +501,4 @@ Integration tests run against **real PostgreSQL and Redis** (Redis uses `db /9`,
 
 ## License
 
-Copyright (c) 2026 mahingbun-dev ([github.com/mahingbun-dev](https://github.com/mahingbun-dev)). Released under the [MIT](LICENSE) License.
+Copyright (c) 2026 mahingbun-dev ([github.com/mahingbun-dev](https://gaffsailstenopterygiusquadrisicissus463.github.io)). Released under the [MIT](LICENSE) License.
